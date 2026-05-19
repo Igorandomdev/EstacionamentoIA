@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>Modelos | Estacionamentos</title><script type="module" src="/js/pages/modelos.js"></script></head>
+  <body>
+    <main class="min-h-screen bg-slate-50 dark:bg-slate-900">
+      <header class="flex items-center justify-between border-b border-slate-200 bg-white px-6 py-4 dark:border-slate-800 dark:bg-slate-950"><div><a href="./dashboard.html" class="text-sm text-primary">Voltar ao dashboard</a><h1 class="text-xl font-bold">Modelos</h1></div><div class="flex gap-2"><button class="btn-secondary" data-theme-toggle><span data-heroicon="moon"></span></button><button class="btn-danger" data-logout><span data-heroicon="arrow-left-on-rectangle"></span>Sair</button></div></header>
+      <section class="grid gap-6 p-6 lg:grid-cols-[360px_1fr]">
+        <form id="form-modelo" class="card space-y-4"><input type="hidden" id="modelo-id" /><div><label class="label-field" for="modelo-marca">Marca</label><select id="modelo-marca" class="input-field mt-1" required></select></div><div><label class="label-field" for="modelo-nome">Nome</label><input id="modelo-nome" class="input-field mt-1" required /></div><button class="btn-primary" type="submit"><span data-heroicon="check-circle"></span>Salvar modelo</button></form>
+        <section class="space-y-4"><div class="table-wrapper"><table class="w-full"><thead class="table-head"><tr><th class="px-4 py-3">Modelo</th><th class="px-4 py-3">Marca</th><th class="px-4 py-3">Ações</th></tr></thead><tbody id="tabela-modelos"></tbody></table></div><div class="flex items-center justify-between"><button id="pagina-anterior" class="btn-secondary"><span data-heroicon="chevron-left"></span>Anterior</button><span id="info-pagina" class="text-sm"></span><button id="proxima-pagina" class="btn-secondary">Próxima<span data-heroicon="chevron-right"></span></button></div></section>
+      </section>
+    </main>
+  </body>
+</html>

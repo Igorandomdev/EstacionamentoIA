@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Entrar | Estacionamentos</title>
+    <script type="module" src="/js/pages/login.js"></script>
+  </head>
+  <body>
+    <main class="grid min-h-screen lg:grid-cols-[1fr_480px]">
+      <section class="hidden bg-slate-900 p-10 text-white lg:flex lg:flex-col lg:justify-between">
+        <img src="./assets/logo.png" alt="Logotipo do sistema" class="h-16 w-16 rounded-xl object-contain" />
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-wide text-purple-200">Controle de estacionamento</p>
+          <h1 class="mt-4 max-w-xl text-4xl font-bold">Gestão didática para entrada, saída e histórico de veículos.</h1>
+        </div>
+        <p class="text-sm text-slate-300">HTML, Tailwind CSS, JavaScript Vanilla, Supabase e SweetAlert2.</p>
+      </section>
+
+      <section class="flex items-center justify-center bg-slate-50 p-6 dark:bg-slate-900">
+        <form id="form-login" class="card w-full max-w-md space-y-5">
+          <div class="text-center">
+            <img src="./assets/logo.png" alt="Logotipo do sistema" class="mx-auto h-16 w-16 rounded-xl object-contain" />
+            <h2 class="mt-4 text-2xl font-bold text-slate-900 dark:text-white">Entrar</h2>
+            <p class="mt-1 text-sm text-slate-600 dark:text-slate-300">Acesse sua conta para continuar.</p>
+          </div>
+
+          <div>
+            <label for="email" class="label-field">E-mail</label>
+            <input id="email" name="email" type="email" class="input-field mt-1" autocomplete="email" required />
+          </div>
+
+          <div>
+            <label for="senha" class="label-field">Senha</label>
+            <input id="senha" name="senha" type="password" class="input-field mt-1" autocomplete="current-password" required />
+          </div>
+
+          <button type="submit" class="btn-primary w-full">
+            <span data-heroicon="power"></span>
+            Entrar
+          </button>
+
+          <button type="button" class="btn-secondary w-full" data-theme-toggle>
+            <span data-heroicon="moon"></span>
+            Alternar tema
+          </button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
