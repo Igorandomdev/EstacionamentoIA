@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard | Estacionamentos</title>
+    <script type="module" crossorigin src="../assets/dashboard-DyIenTkM.js"></script>
+    <link rel="modulepreload" crossorigin href="../assets/layout-D4XaGA1t.js">
+    <link rel="stylesheet" crossorigin href="../assets/layout-jsy__SWJ.css">
+  </head>
+  <body>
+    <div class="min-h-screen lg:grid lg:grid-cols-[256px_1fr]">
+      <aside class="hidden border-r border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-950 lg:block">
+        <a href="./dashboard.html" class="mb-8 flex items-center gap-3">
+          <img src="../assets/logo-DIVXN9jY.png" alt="Logotipo do sistema" class="h-10 w-10 rounded-lg object-contain" />
+          <span class="font-bold">Estacionamentos</span>
+        </a>
+        <nav class="space-y-1">
+          <a class="nav-link nav-link-active" href="./dashboard.html"><span data-heroicon="chart-bar"></span>Dashboard</a>
+          <a class="nav-link" href="./marcas.html"><span data-heroicon="tag"></span>Marcas</a>
+          <a class="nav-link" href="./modelos.html"><span data-heroicon="document-text"></span>Modelos</a>
+          <a class="nav-link" href="./clientes.html"><span data-heroicon="user-group"></span>Clientes</a>
+          <a class="nav-link" href="./veiculos.html"><span data-heroicon="truck"></span>Veículos</a>
+          <a class="nav-link" href="./movimentacoes.html"><span data-heroicon="building-storefront"></span>Movimentações</a>
+          <a class="nav-link" href="./patio.html"><span data-heroicon="clock"></span>Pátio</a>
+          <a class="nav-link" href="./historico.html"><span data-heroicon="calendar-days"></span>Histórico</a>
+        </nav>
+      </aside>
+      <main>
+        <header class="flex items-center justify-between border-b border-slate-200 bg-white px-6 py-4 dark:border-slate-800 dark:bg-slate-950">
+          <div>
+            <p class="text-sm text-slate-500 dark:text-slate-400">Olá, <span data-user-name>Usuário</span></p>
+            <h1 class="text-xl font-bold">Dashboard</h1>
+          </div>
+          <div class="flex items-center gap-2">
+            <button type="button" class="btn-secondary" data-theme-toggle><span data-heroicon="moon"></span></button>
+            <button type="button" class="btn-danger" data-logout><span data-heroicon="arrow-left-on-rectangle"></span>Sair</button>
+          </div>
+        </header>
+        <section class="space-y-6 p-6">
+          <div id="cards-dashboard" class="grid gap-4 md:grid-cols-2 xl:grid-cols-4"></div>
+          <section class="table-wrapper">
+            <div class="flex items-center justify-between px-4 py-3">
+              <h2 class="font-bold">Movimentações recentes</h2>
+            </div>
+            <table class="w-full">
+              <thead class="table-head">
+                <tr>
+                  <th class="px-4 py-3">Placa</th>
+                  <th class="px-4 py-3">Cliente</th>
+                  <th class="px-4 py-3">Entrada</th>
+                  <th class="px-4 py-3">Status</th>
+                </tr>
+              </thead>
+              <tbody id="movimentacoes-recentes"></tbody>
+            </table>
+          </section>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

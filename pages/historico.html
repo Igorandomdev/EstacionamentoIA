@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Histórico | Estacionamentos</title>
+    <script type="module" crossorigin src="../assets/historico-BjYALJ4E.js"></script>
+    <link rel="modulepreload" crossorigin href="../assets/layout-D4XaGA1t.js">
+    <link rel="stylesheet" crossorigin href="../assets/layout-jsy__SWJ.css">
+  </head>
+  <body>
+    <div class="min-h-screen lg:grid lg:grid-cols-[256px_1fr]">
+      <aside class="hidden border-r border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-950 lg:block">
+        <a href="./dashboard.html" class="mb-8 flex items-center gap-3"><img src="../assets/logo-DIVXN9jY.png" alt="Logotipo do sistema" class="h-10 w-10 rounded-lg object-contain" /><span class="font-bold">Estacionamentos</span></a>
+        <nav class="space-y-1"><a class="nav-link" href="./dashboard.html"><span data-heroicon="chart-bar"></span>Dashboard</a><a class="nav-link" href="./marcas.html"><span data-heroicon="tag"></span>Marcas</a><a class="nav-link" href="./modelos.html"><span data-heroicon="document-text"></span>Modelos</a><a class="nav-link" href="./clientes.html"><span data-heroicon="user-group"></span>Clientes</a><a class="nav-link" href="./veiculos.html"><span data-heroicon="truck"></span>Veículos</a><a class="nav-link" href="./movimentacoes.html"><span data-heroicon="building-storefront"></span>Movimentações</a><a class="nav-link" href="./patio.html"><span data-heroicon="clock"></span>Pátio</a><a class="nav-link nav-link-active" href="./historico.html"><span data-heroicon="calendar-days"></span>Histórico</a></nav>
+      </aside>
+      <main>
+        <header class="flex items-center justify-between border-b border-slate-200 bg-white px-6 py-4 dark:border-slate-800 dark:bg-slate-950">
+          <div><p class="text-sm text-slate-500 dark:text-slate-400"><span data-user-name>Usuário</span> · <span data-user-role>Perfil</span></p><h1 class="text-xl font-bold">Histórico</h1></div>
+          <div class="flex items-center gap-2"><button type="button" class="btn-secondary" data-theme-toggle><span data-heroicon="moon"></span></button><button type="button" class="btn-danger" data-logout><span data-heroicon="arrow-left-on-rectangle"></span>Sair</button></div>
+        </header>
+        <section class="space-y-4 p-6">
+          <form id="filtros-historico" class="card grid gap-4 md:grid-cols-4">
+            <div><label class="label-field" for="filtro-placa">Placa</label><input id="filtro-placa" class="input-field mt-1 uppercase" /></div>
+            <div><label class="label-field" for="filtro-inicio">Início</label><input id="filtro-inicio" class="input-field mt-1" type="date" /></div>
+            <div><label class="label-field" for="filtro-fim">Fim</label><input id="filtro-fim" class="input-field mt-1" type="date" /></div>
+            <div><label class="label-field" for="filtro-status">Status</label><select id="filtro-status" class="input-field mt-1"><option value="">Todos</option><option value="aberta">Aberta</option><option value="encerrada">Encerrada</option></select></div>
+            <button class="btn-primary md:col-span-4" type="submit"><span data-heroicon="magnifying-glass"></span>Filtrar</button>
+          </form>
+          <div class="table-wrapper">
+            <table class="w-full">
+              <thead class="table-head"><tr><th class="px-4 py-3">Placa</th><th class="px-4 py-3">Cliente</th><th class="px-4 py-3">Entrada</th><th class="px-4 py-3">Saída</th><th class="px-4 py-3">Valor</th><th class="px-4 py-3">Status</th></tr></thead>
+              <tbody id="tabela-historico"></tbody>
+            </table>
+          </div>
+          <div class="flex items-center justify-between"><button id="pagina-anterior" class="btn-secondary"><span data-heroicon="chevron-left"></span>Anterior</button><span id="info-pagina" class="text-sm text-slate-600 dark:text-slate-300"></span><button id="proxima-pagina" class="btn-secondary">Próxima<span data-heroicon="chevron-right"></span></button></div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

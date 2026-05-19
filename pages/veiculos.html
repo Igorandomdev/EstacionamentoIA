@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>Veículos | Estacionamentos</title>  <script type="module" crossorigin src="../assets/veiculos-Dn6PhOpl.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/layout-D4XaGA1t.js">
+  <link rel="stylesheet" crossorigin href="../assets/layout-jsy__SWJ.css">
+</head>
+  <body>
+    <main class="min-h-screen bg-slate-50 dark:bg-slate-900">
+      <header class="flex items-center justify-between border-b border-slate-200 bg-white px-6 py-4 dark:border-slate-800 dark:bg-slate-950"><div><a href="./dashboard.html" class="text-sm text-primary">Voltar ao dashboard</a><h1 class="text-xl font-bold">Veículos</h1></div><div class="flex gap-2"><button class="btn-secondary" data-theme-toggle><span data-heroicon="moon"></span></button><button class="btn-danger" data-logout><span data-heroicon="arrow-left-on-rectangle"></span>Sair</button></div></header>
+      <section class="grid gap-6 p-6 xl:grid-cols-[420px_1fr]">
+        <form id="form-veiculo" class="card grid gap-4"><input type="hidden" id="veiculo-id" /><div><label class="label-field" for="veiculo-placa">Placa</label><input id="veiculo-placa" class="input-field mt-1 uppercase" required /></div><div><label class="label-field" for="veiculo-cliente">Cliente</label><select id="veiculo-cliente" class="input-field mt-1"></select></div><div><label class="label-field" for="veiculo-marca">Marca</label><select id="veiculo-marca" class="input-field mt-1" required></select></div><div><label class="label-field" for="veiculo-modelo">Modelo</label><select id="veiculo-modelo" class="input-field mt-1" required></select></div><div><label class="label-field" for="veiculo-cor">Cor</label><input id="veiculo-cor" class="input-field mt-1" /></div><div><label class="label-field" for="veiculo-tipo">Tipo de cliente</label><select id="veiculo-tipo" class="input-field mt-1"><option value="mensalista">Mensalista</option><option value="avulso">Avulso</option></select></div><button class="btn-primary" type="submit"><span data-heroicon="check-circle"></span>Salvar veículo</button></form>
+        <section class="space-y-4"><div class="table-wrapper"><table class="w-full"><thead class="table-head"><tr><th class="px-4 py-3">Placa</th><th class="px-4 py-3">Veículo</th><th class="px-4 py-3">Cliente</th><th class="px-4 py-3">Situação</th><th class="px-4 py-3">Ações</th></tr></thead><tbody id="tabela-veiculos"></tbody></table></div><div class="flex items-center justify-between"><button id="pagina-anterior" class="btn-secondary"><span data-heroicon="chevron-left"></span>Anterior</button><span id="info-pagina" class="text-sm"></span><button id="proxima-pagina" class="btn-secondary">Próxima<span data-heroicon="chevron-right"></span></button></div></section>
+      </section>
+    </main>
+  </body>
+</html>

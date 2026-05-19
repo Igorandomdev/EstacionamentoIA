@@ -1,0 +1,9 @@
+import{i as b,s as f,d as h}from"./layout-D4XaGA1t.js";let n=1;const c=10;v();async function v(){await b(),document.getElementById("pagina-anterior").addEventListener("click",()=>g(-1)),document.getElementById("proxima-pagina").addEventListener("click",()=>g(1)),await p()}async function p(){const a=(n-1)*c,e=a+c-1;try{const{data:t,error:o,count:i}=await f.from("movimentacoes").select("id, data_hora_entrada, veiculos(placa, tipo_cliente, marcas(nome), modelos(nome), clientes(nome))",{count:"exact"}).eq("status","aberta").order("data_hora_entrada",{ascending:!0}).range(a,e);if(o)throw o;y(t||[]),E(i||0)}catch(t){await h("Erro ao carregar pátio",t)}}function y(a){const e=document.getElementById("tabela-patio");if(!a.length){e.innerHTML='<tr><td class="table-cell text-center" colspan="5">Não há veículos no pátio.</td></tr>';return}e.innerHTML=a.map(t=>{var o,i,r,l,s,d,m,u;return`
+    <tr class="hover:bg-slate-50 dark:hover:bg-slate-700/40">
+      <td class="table-cell font-semibold">${((o=t.veiculos)==null?void 0:o.placa)||"-"}</td>
+      <td class="table-cell">${((r=(i=t.veiculos)==null?void 0:i.marcas)==null?void 0:r.nome)||"-"} ${((s=(l=t.veiculos)==null?void 0:l.modelos)==null?void 0:s.nome)||""}</td>
+      <td class="table-cell">${((m=(d=t.veiculos)==null?void 0:d.clientes)==null?void 0:m.nome)||"Avulso"}</td>
+      <td class="table-cell">${((u=t.veiculos)==null?void 0:u.tipo_cliente)==="mensalista"?"Mensalista":"Avulso"}</td>
+      <td class="table-cell">${w(t.data_hora_entrada)}</td>
+    </tr>
+  `}).join("")}function E(a){const e=Math.max(1,Math.ceil(a/c));document.getElementById("info-pagina").textContent=`Página ${n} de ${e}`,document.getElementById("pagina-anterior").disabled=n<=1,document.getElementById("proxima-pagina").disabled=n>=e}async function g(a){n+=a,n<1&&(n=1),await p()}function w(a){return a?new Intl.DateTimeFormat("pt-BR",{dateStyle:"short",timeStyle:"short"}).format(new Date(a)):"-"}
